@@ -29,7 +29,8 @@ Not done: no exploitation for access, no password guessing, no testing of other 
 | Scanning | Live hosts, open ports, versions, OS | ping, nmap 7.99 |
 | Analysis | Checked versions and configuration for weaknesses | Nmap scripts, whatweb, Nikto 2.6.1, showmount, netcat, public CVE records |
 
-![S1: Lab addresses on the Kali machine](screenshots/S1.png)
+![S1: Lab addresses on the Kali machine](<img width="1919" height="1079" alt="S1 png" src="https://github.com/user-attachments/assets/1a16aa1b-c2ca-4269-a971-f6ae00ffbc4a" />
+)
 *S1: Lab addresses on the Kali machine*
 
 ## 4. Passive reconnaissance (nmap.org)
@@ -44,10 +45,12 @@ Not done: no exploitation for access, no password guessing, no testing of other 
 
 Certificate transparency (crt.sh) subdomain search: not recorded in this assessment.
 
-![S2: DNS records and nslookup](screenshots/S2.png)
+![S2: DNS records and nslookup](<img width="1919" height="1079" alt="S2 png" src="https://github.com/user-attachments/assets/80b43293-8935-4154-b2a4-eb44c9f6a11d" />
+)
 *S2: DNS records and nslookup*
 
-![S2_search: Search: site:nmap.org filetype:pdf](screenshots/S2_search.png)
+![S2_search: Search: site:nmap.org filetype:pdf](<img width="1919" height="1079" alt="S2_search png" src="https://github.com/user-attachments/assets/0cbe7f56-fda7-41e1-ac3c-458745e540ac" />
+)
 *S2_search: Search: site:nmap.org filetype:pdf*
 
 ## 5. Scanning results
@@ -70,10 +73,12 @@ Host discovery found four addresses: .100 (likely the VirtualBox DHCP server), .
 
 Operating system: Linux 2.6.x (Nmap guess 2.6.9 to 2.6.33; Nmap warned the OS result may be unreliable).
 
-![S3: Quick port scan](screenshots/S3.png)
+![S3: Quick port scan](<img width="1919" height="1079" alt="S3 png" src="https://github.com/user-attachments/assets/fca54ec4-266e-445d-afea-5d2f0384ddab" />
+)
 *S3: Quick port scan*
 
-![S4: Default scripts and service versions](screenshots/S4.png)
+![S4: Default scripts and service versions](<img width="1919" height="1079" alt="S4 png" src="https://github.com/user-attachments/assets/2e9b2f85-23f0-4e30-a366-7296130d1b64" />
+)
 *S4: Default scripts and service versions*
 
 ## 6. Findings
@@ -88,7 +93,8 @@ Operating system: Linux 2.6.x (Nmap guess 2.6.9 to 2.6.33; Nmap warned the OS re
 | Impact | An attacker can take full root control without a password. |
 | Fix | Remove this build, use a supported FTP server or SFTP, disable anonymous login, firewall port 21. |
 
-![S5: FTP anonymous login and backdoor check](screenshots/S5.png)
+![S5: FTP anonymous login and backdoor check](<img width="1919" height="1079" alt="S5 png" src="https://github.com/user-attachments/assets/eefd54ba-756d-4aa0-a93a-a68af56dff64" />
+)
 *S5: FTP anonymous login and backdoor check*
 
 ### F2. Whole file system shared over NFS - High
@@ -111,7 +117,8 @@ Operating system: Linux 2.6.x (Nmap guess 2.6.9 to 2.6.33; Nmap warned the OS re
 | Impact | If this copy is the trojaned download, a remote attacker can run commands. |
 | Fix | Remove the service, or install a supported release from a verified source. |
 
-![S9_irc: Version reported by the IRC server](screenshots/S9_irc.png)
+![S9_irc: Version reported by the IRC server](<img width="1920" height="1080" alt="Irc_version tpng" src="https://github.com/user-attachments/assets/6cc3dba5-550c-4d9d-8cc8-197f253e46e4" />
+)
 *S9_irc: Version reported by the IRC server*
 
 ### F4. Samba username map script flaw - Medium score
@@ -126,7 +133,8 @@ Operating system: Linux 2.6.x (Nmap guess 2.6.9 to 2.6.33; Nmap warned the OS re
 
 False negative: the smb-vuln* scripts did not report CVE-2007-2447 (one script also failed to run). No alert does not mean safe, so versions must be researched by hand.
 
-![S7_samba: Samba version and smb-vuln scripts](screenshots/S7_samba.png)
+![S7_samba: Samba version and smb-vuln scripts](<img width="1919" height="1079" alt="Samba png" src="https://github.com/user-attachments/assets/ccfe904a-4290-40ce-bd16-73a6f71051ba" />
+)
 *S7_samba: Samba version and smb-vuln scripts*
 
 ### F5. Unencrypted remote login (Telnet) - High
@@ -139,7 +147,8 @@ False negative: the smb-vuln* scripts did not report CVE-2007-2447 (one script a
 | Impact | Passwords and commands can be read by anyone able to capture the traffic. |
 | Fix | Disable Telnet; use a supported SSH version with key login. |
 
-![S8_challenge: Telnet, NFS and IRC checks](screenshots/S8_challenge.png)
+![S8_challenge: Telnet, NFS and IRC checks](<img width="1920" height="1080" alt="S7 png" src="https://github.com/user-attachments/assets/03fe3669-d64e-4735-8047-cbb9c8e02a3a" />
+)
 *S8_challenge: Telnet, NFS and IRC checks*
 
 ### F6. phpinfo() page is public - Medium
@@ -164,10 +173,12 @@ False negative: the smb-vuln* scripts did not report CVE-2007-2447 (one script a
 
 Other web observations: Apache 2.2.8 and PHP 5.2.4 are outdated; directory listing on /doc/, /test/ and /icons/; phpMyAdmin files are reachable. The Nikto scan stopped at its 180-second limit, so the web results may be incomplete.
 
-![S6: whatweb and Nikto results](screenshots/S6.png)
+![S6: whatweb and Nikto results](<img width="1920" height="1080" alt="S6 1 png" src="https://github.com/user-attachments/assets/a6210e82-fd12-467d-93d0-dc6174e77a64" />
+)
 *S6: whatweb and Nikto results*
 
-![S6b: Nikto results, continued](screenshots/S6b.png)
+![S6b: Nikto results, continued](<img width="1920" height="1080" alt="S6 2 png" src="https://github.com/user-attachments/assets/ef57b7ba-9589-40bf-9879-f041d2abdbee" />
+)
 *S6b: Nikto results, continued*
 
 ## 7. Priority list
